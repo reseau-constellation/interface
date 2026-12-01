@@ -1,6 +1,5 @@
 export type Signature = {
-    signature: string;
-    clefPublique: string;
-    empreinteIdentité: string;
-  };
-  
+  signature: string;
+  clefPublique: string;
+  empreinteIdentité: string;
+};

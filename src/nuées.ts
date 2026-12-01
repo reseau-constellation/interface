@@ -76,8 +76,12 @@ export type DonnéesRangéeNuée = {
   auteurs: InfoAuteur[];
 };
 
+export type DonnéesRangéeNuéeExportée = Omit<DonnéesRangéeNuée, "auteurs"> & {
+  auteurs: string[];
+};
+
 export type DonnéesTableauNuéeExportées = {
   nomTableau: string;
-  données: DonnéesRangéeNuée[];
+  données: DonnéesRangéeNuéeExportée[];
   documentsMédias: Set<string>;
 };
