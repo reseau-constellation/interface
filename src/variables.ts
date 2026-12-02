@@ -1,6 +1,6 @@
 import type { BaseÉpingleFavoris } from "./favoris.ts";
 
-export type CatégorieBaseVariables =
+export type CatégorieBaseVariable =
   | "numérique"
   | "horoDatage"
   | "intervaleTemps"
@@ -16,11 +16,11 @@ export type CatégorieBaseVariables =
 export type CatégorieVariable =
   | {
       type: "simple";
-      catégorie: CatégorieBaseVariables;
+      catégorie: CatégorieBaseVariable;
     }
   | {
       type: "liste";
-      catégorie: CatégorieBaseVariables;
+      catégorie: CatégorieBaseVariable;
     };
 
 // Types épingles
