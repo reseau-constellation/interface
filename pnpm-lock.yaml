@@ -62,7 +62,7 @@ importers:
         version: 7.3.0(eslint@10.16.0(supports-color@8.1.1))
       libp2p:
         specifier: ^3.5.2
-        version: 3.5.3
+        version: 3.5.4
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -1375,6 +1375,9 @@ packages:
 
   '@libp2p/peer-store@12.0.34':
     resolution: {integrity: sha512-a/VBfQGZW/9qwYcsSkR7xNa/qg7weRgqb07IJJtSPIYc8AIPmQc7D+gna4knq92c/nh6zV48yNO2IFVm85ZUYA==}
+
+  '@libp2p/peer-store@12.0.35':
+    resolution: {integrity: sha512-CbNVJ5lgFL438+xuXVrJOn3DHpuGuO/NEBIvGVC2QGDDZ63WJIXDwT/euo3POB4KM+rcNo/CBSCDNRMhLNqogA==}
 
   '@libp2p/ping@3.1.18':
     resolution: {integrity: sha512-SCMdi0lX9K40MhEtIHAPdrsCsja0GhqA2Ow8gymljCTzYlqtc44pH3nMqOb4AL57BsNGucSA7Eu8jrCuFIfH1Q==}
@@ -4583,6 +4586,9 @@ packages:
 
   libp2p@3.5.3:
     resolution: {integrity: sha512-vwxgkXN2PxgeMtj+q5oPb9LzD/7rH2HEJoKiGSfJ5cUlEoEc24Ssxz/BURd+Y1GnComLCfdDotUvuigRXYFv/Q==}
+
+  libp2p@3.5.4:
+    resolution: {integrity: sha512-Yebs2n6y1fAONpVJJkyGXAO5xHTaamvSV/SkmBQWmxYC/lX05EqPKFPZExl5TFnMa36DsFbejJbNv96ikL1gkw==}
 
   lilconfig@2.1.0:
     resolution: {integrity: sha512-utWOt/GHzuUxnLKxB6dk81RoOeoNeHgbrXiuGk4yyF5qlRz+iIVWu56E2fqGHFrXz0QNUhLB/8nKqvRH66JKGQ==}
@@ -8719,6 +8725,23 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
+  '@libp2p/peer-store@12.0.35':
+    dependencies:
+      '@libp2p/crypto': 5.2.1
+      '@libp2p/interface': 3.4.0
+      '@libp2p/peer-collections': 7.0.34
+      '@libp2p/peer-id': 6.0.19
+      '@libp2p/peer-record': 9.0.20
+      '@multiformats/multiaddr': 13.0.3
+      interface-datastore: 10.0.1
+      it-all: 3.0.11
+      main-event: 1.0.5
+      mortice: 3.3.1
+      multiformats: 14.0.8
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
   '@libp2p/ping@3.1.18':
     dependencies:
       '@libp2p/interface': 3.4.0
@@ -12750,6 +12773,36 @@ snapshots:
       '@libp2p/peer-collections': 7.0.34
       '@libp2p/peer-id': 6.0.19
       '@libp2p/peer-store': 12.0.34
+      '@libp2p/utils': 7.4.7
+      '@multiformats/dns': 1.0.15
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      any-signal: 4.2.0
+      datastore-core: 12.0.1
+      interface-datastore: 10.0.1
+      it-merge: 3.0.15
+      it-parallel: 3.0.16
+      main-event: 1.0.5
+      multiformats: 14.0.8
+      p-defer: 4.0.1
+      p-event: 8.0.2
+      p-retry: 9.0.0
+      progress-events: 1.1.0
+      race-signal: 2.0.2
+      uint8arrays: 6.1.1
+
+  libp2p@3.5.4:
+    dependencies:
+      '@chainsafe/is-ip': 2.1.0
+      '@chainsafe/netmask': 2.0.0
+      '@libp2p/crypto': 5.2.1
+      '@libp2p/interface': 3.4.0
+      '@libp2p/interface-internal': 3.2.4
+      '@libp2p/logger': 6.2.17
+      '@libp2p/multistream-select': 7.0.34
+      '@libp2p/peer-collections': 7.0.34
+      '@libp2p/peer-id': 6.0.19
+      '@libp2p/peer-store': 12.0.35
       '@libp2p/utils': 7.4.7
       '@multiformats/dns': 1.0.15
       '@multiformats/multiaddr': 13.0.3
