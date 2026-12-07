@@ -28,8 +28,9 @@ export interface RésultatObjectifRecherche<
 }
 
 export interface RésultatRecherche<T extends InfoRésultat = InfoRésultat> {
-  résultatObjectif: RésultatObjectifRecherche<T>;
   id: string;
+  résultatObjectif: RésultatObjectifRecherche<T>;
+  score: number;
 }
 
 export type SuivreConfianceRecherche = (args: {
