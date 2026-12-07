@@ -30,7 +30,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "nettoyer": "rimraf dist",
+    "nettoyer": "rimraf dist && rimraf tsconfig.tsbuildinfo",
     "compiler": "pnpm versioner && pnpm nettoyer && pnpm tsc -p tsconfig.json",
     "test": "pnpm compiler",
     "formatter": "pnpm prettier --ignore-path .gitignore --write \"**/*.+(js|ts|json)\" && pnpm eslint --ext .js,.ts src",
