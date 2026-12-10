@@ -62,7 +62,7 @@ importers:
         version: 7.3.0(eslint@10.16.0(supports-color@8.1.1))
       libp2p:
         specifier: ^3.5.2
-        version: 3.5.4
+        version: 3.5.6
       prettier:
         specifier: ^3.10.1
         version: 3.10.2
@@ -1325,8 +1325,8 @@ packages:
   '@libp2p/interface-internal@3.2.3':
     resolution: {integrity: sha512-Q2WvkTFgvVTAZWW/61pUy5gFRsrP+0rHk4emw8c8sj8oLUg1H+3ttHpfkmcAcAHeTxf/U/zhk0skc8gZxJRkHQ==}
 
-  '@libp2p/interface-internal@3.2.4':
-    resolution: {integrity: sha512-EAI/IrWBfoAda3j2OhL5fDji00ma8xTuYetqCcCdmV/NJsVxIHbSzSxRDuAvocyTBy1o/o2V5uglgV3pReLYdA==}
+  '@libp2p/interface-internal@3.2.5':
+    resolution: {integrity: sha512-x6kKXnkRttUk+hoE7pGzwcexqQkwDCAdUadzH8qgOqtqlHF3OpmsyY3W5kYdi6njlcKWVDsoLXzW5uvPU6GqMA==}
 
   '@libp2p/interface@3.4.0':
     resolution: {integrity: sha512-WBBw0NyLAWZz2HYfG2bXjBB2Qa0Aa6ssrQQCLZXHaMEJTdXiEagmQDojqXpy2Y6uvn1C+c4vBJkUulrgV0nfsg==}
@@ -1358,8 +1358,8 @@ packages:
   '@libp2p/peer-collections@7.0.33':
     resolution: {integrity: sha512-Vc9miPg125vjT+grSZoqMXB1ba7W8Utfogdcu4Y+Y7kSUkHsGiazWwqpSyctaUljA8y+muxRVoFHTq3vcUy9gA==}
 
-  '@libp2p/peer-collections@7.0.34':
-    resolution: {integrity: sha512-RiJ5npHn4mk04StGBnTpBiIc9ZTP7f5CObJY1r/Y+c9m4tCA/LUQqgPEELZfckAFbNcjqoSt455I61BkGvHsBw==}
+  '@libp2p/peer-collections@7.0.35':
+    resolution: {integrity: sha512-tLWuuN7rT1BYYBRyrGt8scfenJ3lJEu5AKJlcAMXTdqA+ChcxQAk5WytNUSSVs1P1Fscke9yhl6k+aE1MZI2hQ==}
 
   '@libp2p/peer-id@6.0.18':
     resolution: {integrity: sha512-qQNWJbU+2g5TNjvbT58tTbI3oftSCea7rtcslRjFOD7KkmVi7YgNy9KVH8XbLra0K/f3sH6XOAIYIDsxwFm3ZQ==}
@@ -1373,8 +1373,11 @@ packages:
   '@libp2p/peer-record@9.0.20':
     resolution: {integrity: sha512-mhpr+LNx/9iGiko0IW1pSVEqJwl4WUHOIxv7ekRj4wBnnU99ALMhweNncWnjq7+hXAHZ47lr1ayhDSldpfuflA==}
 
-  '@libp2p/peer-store@12.0.35':
-    resolution: {integrity: sha512-CbNVJ5lgFL438+xuXVrJOn3DHpuGuO/NEBIvGVC2QGDDZ63WJIXDwT/euo3POB4KM+rcNo/CBSCDNRMhLNqogA==}
+  '@libp2p/peer-store@12.0.36':
+    resolution: {integrity: sha512-N6ZzzbgreMx1j24hjTCNtU0iwVZWe8iP0aPfBcU9/1rYbSzxp6qybdmQBtKY+Jp+le85DZng24yud87W0eFuIg==}
+
+  '@libp2p/peer-store@12.0.37':
+    resolution: {integrity: sha512-4e1IvXvXpBaeQwuHXeiA+xUaVr7g4du2ehdmDotc+VRKM+G2I5F3kqnJeId3mvBYS+bgI7O4jliJAfZkMNXU2Q==}
 
   '@libp2p/ping@3.1.18':
     resolution: {integrity: sha512-SCMdi0lX9K40MhEtIHAPdrsCsja0GhqA2Ow8gymljCTzYlqtc44pH3nMqOb4AL57BsNGucSA7Eu8jrCuFIfH1Q==}
@@ -4622,8 +4625,11 @@ packages:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
     engines: {node: '>= 0.8.0'}
 
-  libp2p@3.5.4:
-    resolution: {integrity: sha512-Yebs2n6y1fAONpVJJkyGXAO5xHTaamvSV/SkmBQWmxYC/lX05EqPKFPZExl5TFnMa36DsFbejJbNv96ikL1gkw==}
+  libp2p@3.5.5:
+    resolution: {integrity: sha512-E7VCW178Z8IYqaAs4DaviDSYsOFaKZD35BLzs78AtxQkFJuT31TUWcrxP2xCFJWgo/kBxFud1clLIENj/Uo84Q==}
+
+  libp2p@3.5.6:
+    resolution: {integrity: sha512-M0esHaeDPut30RfEL9ZAGuPTJRi2Wv49hD3xeWNQsWVq9vzoff6U3kkg2VOX7/i0pwlrT0uUO6YhgHnAlXzO6w==}
 
   lilconfig@2.1.0:
     resolution: {integrity: sha512-utWOt/GHzuUxnLKxB6dk81RoOeoNeHgbrXiuGk4yyF5qlRz+iIVWu56E2fqGHFrXz0QNUhLB/8nKqvRH66JKGQ==}
@@ -8270,7 +8276,7 @@ snapshots:
       '@multiformats/multiaddr': 13.0.3
       it-foreach: 2.1.7
       it-map: 3.1.6
-      libp2p: 3.5.4
+      libp2p: 3.5.5
       multiformats: 14.0.8
       uint8arrays: 6.1.1
     transitivePeerDependencies:
@@ -8569,10 +8575,10 @@ snapshots:
       '@multiformats/multiaddr': 13.0.3
       progress-events: 1.1.0
 
-  '@libp2p/interface-internal@3.2.4':
+  '@libp2p/interface-internal@3.2.5':
     dependencies:
       '@libp2p/interface': 3.4.0
-      '@libp2p/peer-collections': 7.0.34
+      '@libp2p/peer-collections': 7.0.35
       '@multiformats/multiaddr': 13.0.3
       progress-events: 1.1.0
 
@@ -8698,7 +8704,7 @@ snapshots:
       '@libp2p/utils': 7.4.6
       multiformats: 14.0.8
 
-  '@libp2p/peer-collections@7.0.34':
+  '@libp2p/peer-collections@7.0.35':
     dependencies:
       '@libp2p/interface': 3.4.0
       '@libp2p/peer-id': 6.0.19
@@ -8743,11 +8749,28 @@ snapshots:
       uint8arraylist: 3.0.2
       uint8arrays: 6.1.1
 
-  '@libp2p/peer-store@12.0.35':
+  '@libp2p/peer-store@12.0.36':
     dependencies:
       '@libp2p/crypto': 5.2.1
       '@libp2p/interface': 3.4.0
-      '@libp2p/peer-collections': 7.0.34
+      '@libp2p/peer-collections': 7.0.35
+      '@libp2p/peer-id': 6.0.19
+      '@libp2p/peer-record': 9.0.20
+      '@multiformats/multiaddr': 13.0.3
+      interface-datastore: 10.0.1
+      it-all: 3.0.11
+      main-event: 1.0.5
+      mortice: 3.3.1
+      multiformats: 14.0.8
+      protons-runtime: 7.1.2
+      uint8arraylist: 3.0.2
+      uint8arrays: 6.1.1
+
+  '@libp2p/peer-store@12.0.37':
+    dependencies:
+      '@libp2p/crypto': 5.2.1
+      '@libp2p/interface': 3.4.0
+      '@libp2p/peer-collections': 7.0.35
       '@libp2p/peer-id': 6.0.19
       '@libp2p/peer-record': 9.0.20
       '@multiformats/multiaddr': 13.0.3
@@ -12831,18 +12854,48 @@ snapshots:
       prelude-ls: 1.2.1
       type-check: 0.4.0
 
-  libp2p@3.5.4:
+  libp2p@3.5.5:
     dependencies:
       '@chainsafe/is-ip': 2.1.0
       '@chainsafe/netmask': 2.0.0
       '@libp2p/crypto': 5.2.1
       '@libp2p/interface': 3.4.0
-      '@libp2p/interface-internal': 3.2.4
+      '@libp2p/interface-internal': 3.2.5
       '@libp2p/logger': 6.2.17
       '@libp2p/multistream-select': 7.0.34
-      '@libp2p/peer-collections': 7.0.34
+      '@libp2p/peer-collections': 7.0.35
       '@libp2p/peer-id': 6.0.19
-      '@libp2p/peer-store': 12.0.35
+      '@libp2p/peer-store': 12.0.36
+      '@libp2p/utils': 7.4.7
+      '@multiformats/dns': 1.0.15
+      '@multiformats/multiaddr': 13.0.3
+      '@multiformats/multiaddr-matcher': 3.0.2
+      any-signal: 4.2.0
+      datastore-core: 12.0.1
+      interface-datastore: 10.0.1
+      it-merge: 3.0.15
+      it-parallel: 3.0.16
+      main-event: 1.0.5
+      multiformats: 14.0.8
+      p-defer: 4.0.1
+      p-event: 8.0.2
+      p-retry: 9.0.0
+      progress-events: 1.1.0
+      race-signal: 2.0.2
+      uint8arrays: 6.1.1
+
+  libp2p@3.5.6:
+    dependencies:
+      '@chainsafe/is-ip': 2.1.0
+      '@chainsafe/netmask': 2.0.0
+      '@libp2p/crypto': 5.2.1
+      '@libp2p/interface': 3.4.0
+      '@libp2p/interface-internal': 3.2.5
+      '@libp2p/logger': 6.2.17
+      '@libp2p/multistream-select': 7.0.34
+      '@libp2p/peer-collections': 7.0.35
+      '@libp2p/peer-id': 6.0.19
+      '@libp2p/peer-store': 12.0.37
       '@libp2p/utils': 7.4.7
       '@multiformats/dns': 1.0.15
       '@multiformats/multiaddr': 13.0.3
