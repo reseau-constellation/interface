@@ -20,7 +20,7 @@ importers:
         version: 10.0.1(eslint@10.17.0(supports-color@8.1.1))
       '@libp2p/interface':
         specifier: ^3.4.0
-        version: 3.4.0
+        version: 3.5.0
       '@orbitdb/core-types':
         specifier: ^2.0.0
         version: 2.0.0(react-native@0.88.1(@babel/core@7.29.13(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -1333,6 +1333,9 @@ packages:
 
   '@libp2p/interface@3.4.0':
     resolution: {integrity: sha512-WBBw0NyLAWZz2HYfG2bXjBB2Qa0Aa6ssrQQCLZXHaMEJTdXiEagmQDojqXpy2Y6uvn1C+c4vBJkUulrgV0nfsg==}
+
+  '@libp2p/interface@3.5.0':
+    resolution: {integrity: sha512-G3UZ2QuJvWSkNgc7A2pAtCxyy13sBiDPUv4ymwCZHasd8wSocmIx5fMVBLzSg/kUf3ouDz3VZXT0pJQ2gb5KnA==}
 
   '@libp2p/kad-dht@16.4.10':
     resolution: {integrity: sha512-oFAZ2cB1UJZ+GoQikoH6JgrQ4XiCs1NlGT9GtYrBiQxv1ncgjDAsz+prN3I3BClDsMxydzdZ3bDaPOmbdLFe5w==}
@@ -8592,6 +8595,15 @@ snapshots:
       progress-events: 1.1.0
 
   '@libp2p/interface@3.4.0':
+    dependencies:
+      '@multiformats/dns': 1.0.15
+      '@multiformats/multiaddr': 13.0.3
+      main-event: 1.0.5
+      multiformats: 14.0.8
+      progress-events: 1.1.0
+      uint8arraylist: 3.0.2
+
+  '@libp2p/interface@3.5.0':
     dependencies:
       '@multiformats/dns': 1.0.15
       '@multiformats/multiaddr': 13.0.3
